@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-navy-950 text-slate-200 font-body;
+}
+
+.section-container {
+  @apply max-w-6xl mx-auto px-6 md:px-10 py-20;
+}
+
+.card {
+  @apply bg-navy-800/60 border border-navy-700 rounded-2xl p-6 backdrop-blur-sm;
+}
+
+.btn-primary {
+  @apply inline-flex items-center gap-2 bg-amber-500 text-navy-950 font-semibold px-6 py-3 rounded-full hover:bg-amber-400 transition-colors;
+}
+
+.btn-outline {
+  @apply inline-flex items-center gap-2 border border-teal-400 text-teal-400 font-semibold px-6 py-3 rounded-full hover:bg-teal-400 hover:text-navy-950 transition-colors;
+}
+
+.chip {
+  @apply text-xs md:text-sm px-3 py-1 rounded-full bg-navy-700 text-teal-300 border border-navy-700;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0a1224;
+}
+::-webkit-scrollbar-thumb {
+  background: #162542;
+  border-radius: 8px;
+}
